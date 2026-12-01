@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>forms in HTML</title>
+</head>
+<body>
+    <h1>Forms in html</h1>
+    <form action="/submit.php">
+        <!-- Text field -->
+       <div>
+         <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter Name">
+       </div> 
+       <!-- Phone field -->
+        <div>
+         <label for="phone">Phone</label>
+        <input id="phone" type="tel" placeholder="Enter Phone">
+       </div>
+       <!-- Email field -->
+         <div>
+         <label for="Email">Email</label>
+        <input id="Email" type="email" placeholder="Enter Email">
+       </div>
+       <!-- date field -->
+        <div>
+            <label for="date">Date</label>
+            <input id="date" type="date" placeholder="Enter Date">
+        </div>
+        <!-- dropdown field -->
+         <div>
+            <label for="gender">Gender</label>
+            <select  id="gender" required>
+                <option value="" disabled selected >Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="others">Others</option>
+            </select>
+         </div>
+
+         <!-- Radio button field -->
+          <p>subscription plan</p>
+          <input type="radio" name="subscription" id="basic" value="basic">
+          <label for="basic">basic</label>
+          <input type="radio" name="subscription" id="premium" value="premium">
+          <label for="premium">Premium</label>
+          <input type="radio" name="subscription" id="vip" value="vip">
+          <label for="vip">VIP</label>
+         <!-- Checkbox -->
+        <div>
+         <input type="checkbox" name="checkbox" id="terms">
+          <label for="terms">Check the field</label>
+        </div>
+
+        <div>
+            <label for="comments">Comments</label>
+            <textarea name="text" id="comments" placeholder="write something"></textarea>
+        </div>
+
+        <!-- submit field -->
+         <input type="submit">
+    </form>
+</body>
+</html>
